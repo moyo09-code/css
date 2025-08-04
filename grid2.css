@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* .flexxy{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    gap: 20px;
+} 
+.flexxy .goods{
+    background:blanchedalmond;
+    color: palevioletred;
+    padding: 10px;
+}
+.flexxy .goods.bought{
+    height: 300px;
+}
+.flexxy .goods.sold{
+    height: 500px;
+} */
+.griddy{
+    margin: 5   px;
+    display: grid;
+    grid-template-columns: 4fr 7fr ;
+    gap: 40px;
+}
+.griddy .goods{
+    background: rebeccapurple;
+    color: plum;
+    padding: 20px;
+}

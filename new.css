@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+   padding: 70px;
+    text-align: center;
+    background-color: rgb(51, 68, 34);  
+}
+.class{
+    color: deeppink;
+}
+.hi{
+    color: deeppink;
+}
+.gcontainer{
+    margin: 80px;
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+    align-content: space-evenly;
+    gap: 20px;
+    color: deeppink;
+    border-radius: 10px;
+}
+.MED{
+ border: 2px solid lightsteelblue; 
+ padding: 40px;
+ background:rgb(130, 124, 90);
+}
+.h{
+    border-bottom: 2px solid  lightsteelblue;
+
+}

@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ .container{
+    display: grid;
+    background: rgb(149, 214, 255);
+    margin: 5px;
+    grid-template-columns: 5fr 5fr;  
+    height: 100vh; 
+    
+   
+} 
+.container1 .grid{
+    background:white;
+    margin: 40px;
+    padding: 20px;
+    border: 2px solid white;
+    align-content: space-evenly;
+    border-radius: 10px;
+}
+.new{
+    color:blue;
+}
+.blue{
+    color: rgb(60, 60, 212);
+}
+
+
+.light{
+    color: rgb(44, 44, 109);
+}
+.container2 .dis{
+    background: darkblue;
+    margin: 40px;
+    padding: 20px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    align-content: space-evenly;
+}
+.text{
+    color: white;
+}
+.white{
+    color: aliceblue;
+}

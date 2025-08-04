@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.noodles{
+    display: flex;
+     justify-content: space-around;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.noodles .box{
+    padding: 15px;
+    background: palegreen;
+    color: blue;
+}
+.noodles .box.long{
+    height: 250px;
+}
+.noodles .box.longer{
+    height: 500px;
+}
+.top{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+   gap: 30px;
+}
+.top .box{
+    background: blueviolet;
+    color:powderblue;
+    padding: 25px;
+    text-align: center;
+}
