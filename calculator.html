@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-zinc-700">
+    <h1 class="text-center text-white m-5 text-4xl">Mide's Calculator</h1>
+  <div class="bg-zinc-400 w-110 h-120 rounded-3xl m-20 ml-120">
+    <input type="text" id="input" class="bg-black text-white w-90 h-20 m-10 text-right text-4xl rounded-xl p-5" readonly>
+    <div class="grid grid-cols-4 grid-row-5 gap-4">
+        <button class="bg-orange-500 text-white text-2xl rounded-xl p-2 ml-5" onclick="appendToInput('%')">%</button>
+        <button class="bg-orange-500 text-white text-2xl rounded-xl p-2" onclick="clearEntry()">CE</button>
+        <button class="bg-orange-500 text-white text-2xl rounded-xl p-2" onclick="clearInput()">C</button>
+        <button class="bg-white text-black text-2xl rounded-xl p-2 mr-5" onclick="deleteLast()">DE</button>
+
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2 ml-5" onclick="appendToInput('7')">7</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('8')">8</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('9')">9</button>
+        <button class="bg-white text-black text-2xl rounded-xl p-2 mr-5" onclick="appendToInput('*')">x</button>
+
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2 ml-5" onclick="appendToInput('4')">4</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('5')">5</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('6')">6</button>
+        <button class="bg-white text-black text-2xl rounded-xl p-2 mr-5" onclick="appendToInput('-')">-</button>
+
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2 ml-5" onclick="appendToInput('1')">1</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('2')">2</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('3')">3</button>
+        <button class="bg-white text-black text-2xl rounded-xl p-2 mr-5" onclick="appendToInput('+')">+</button>
+
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2 ml-5" onclick="appendToInput('/')">/</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('0')">0</button>
+        <button class="bg-zinc-500 text-white text-2xl rounded-xl p-2" onclick="appendToInput('.')">.</button>
+        <button class="bg-white text-black text-2xl rounded-xl p-2 mr-5" onclick="calculateResult()">=</button>
+    </div>
+</div>
+
+<script>
+    const input = document.getElementById('input');
+    let currentInput = '';
+    let firstNumber = null;
+    let operator = null;
+     
+
+    function appendToInput(value) {
+        if (shouldResetInput) {
+            input.value = '';
+           
+        }
+        input.value += value;
+        currentInput = input.value;
+    }
+    function clearInput() {
+        input.value = '';
+    }
+    function clearEntry() {
+        input.value = input.value.slice(0, -3);
+        currentInput = input.value;
+    }
+    function deleteLast() {
+        input.value = input.value.slice(0, -1);
+        currentInput = input.value;
+    }
+    // function calculateResult() {
+    //     try {
+    //         input.value = eval(input.value.replace(/x/, '*'));
+    //     } catch {
+    //         input.value = 'Error';
+    //     }
+    // }
+    function chooseOperator(op){
+        if(firstNumber === null){
+            firstNumber = parseFloat(input.value);
+        } else {
+           firstNumber = operate(firstNumber, parseFloat(input.value), operator);
+           input.value = firstNumber;
+        }
+        operator = op;
+        
+    }
+    
+    function operate(a,b,op){
+        switch(op){
+            case '+':return a + b;
+            case '-':return a - b;
+            case '*':return a * b;
+            case '/':return b !==0 ? a / b :'Error';
+            case '%':return a % b;
+            default:return b;
+        }
+    }
+    function calculateResult(){
+        if(operator === null || firstNumber === null) result;
+            const secondNumber = parseFloat(input.value);
+            const result = operate(firstNumber, secondNumber, operator);
+            input.value = result;
+            firstNumber = input.value;
+            operator = null;
+           
+    }
+    document.addEventListener('keydown', (event) => {
+        const key = event.key;
+
+        if (!isNaN(key) || ['+', '-', '*', '/', '%', '.'].includes(key)) {
+            appendToInput(key);
+        } else if (key === 'Enter' || key === '=') {
+            calculateResult();
+        } else if (key === 'Backspace' || ['f']) {
+            deleteLast();
+        } else if (key.toLowerCase() === 'c') {
+            clearInput();
+        }
+    });
+</script>
+</body>
+</html>

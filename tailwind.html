@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+            <div class="w-full h-screen bg-[#0C2740] py-8 px-2">
+                <img src="images.jpg/pay.svg" alt="logo" class="w-[130px] mx-auto mb-8" />
+            
+                <div class="login-box bg-white px-10 py-6 rounded-md w-[500px] mx-auto">
+                    <h3 class="text-center text-gray-600 text-base uppercase mb-6">LOG IN TO YOUR ACCOUNT</h3>
+            
+                    <form class="space-y-7">
+                        <input type="email" placeholder="Email address" id="email" class="block w-full p-3 border border-gray-300 rounded-md text-sm"/>
+            
+                        <input type="password" placeholder="Password" id="password" class="block w-full p-3 border border-gray-300 rounded-md text-sm"/>
+                        <button
+                            class="w-full p-3 text-white bg-[#6CC986] rounded-md">log in</button>
+                            <p class="text-center text-blue-500 text-xl font-bold">Log in with passkey</p>
+                            <p class="text-center text-blue-500 text-xl font-bold pb-5">Log in with Single Sign-On (SSO)</p>
+                    </form>
+        </div>
+                    <p class="text-center text-white pt-7 font-normal text-xl">New to Paystack? Sign up</p>
+                    <p class="text-center text-white pt-5 font-normal text-xl hover:underline duration-0.5">Forgot your password?</p>
+    </div>
+</body>
+</html>

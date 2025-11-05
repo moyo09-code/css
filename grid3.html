@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .top{
+            display: grid;
+            grid-template-rows: repeat(4,150px);
+            grid-template-columns: repeat(3,1fr);
+        }
+        .box{
+            border: 2px solid black;
+            margin: 10px;
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+            background: lightblue;
+        }
+        .longer{
+            grid-column: span 2;
+            background: lightgreen;
+        }
+        .long{
+            grid-row: span 2;
+            background: lightcoral;
+        }
+    </style>
+</head>
+<body>
+    <h1>Grid</h1>
+    <div class="top">
+        <p class="box long">1 pack</p>
+        <p class="box">2 pack</p>
+        <p class="box">3 pack</p>
+        <p class="box">4 pack</p>
+        <p class="box longer">5 pack</p>
+        <p class="box">6 pack</p>
+        <p class="box">7 pack</p>
+        <p class="box">8 pack</p>
+        <p class="box">9 pack</p>
+        <p class="box">10 pack</p>
+        <p class="box">11 pack</p>
+        <p class="box">12 pack</p>
+</body>
+</html>

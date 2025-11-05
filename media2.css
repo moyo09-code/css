@@ -27,3 +27,13 @@
         display: block;
     }
 }
+#btn{
+    padding: 30px;
+    margin-left: 50%;
+    border-radius: 10px;
+    background: chartreuse;
+    color: chocolate;
+    border: none;
+    font-size: 30px;
+    font-weight: 700;
+}

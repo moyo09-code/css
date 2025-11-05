@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="group relative w-64 h-40 bg-gray-200 overflow-hidden rounded-lg shadow-lg">
+    <!-- Content (text or anything else) -->
+    <div class="p-4">
+        <h2 class="text-lg font-bold">Hover Me</h2>
+        <p class="text-sm text-gray-600">Watch the image slide in 👀</p>
+    </div>
+
+    <!-- Hidden image -->
+    <img src="images.jpg/fanta.jpg" alt="Sliding Image"
+        class="absolute inset-0 w-full h-full object-cover transform translate-x-full opacity-0 transition-all duration-500 ease-in-out group-hover:translate-x-0 group-hover:opacity-100" />
+</div>
+</body>
+</html>

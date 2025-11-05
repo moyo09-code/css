@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+}
+.header{
+    padding: 20px;
+    display: flex;
+    background:#FFF6EE;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 2px solid#F7EFE9;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.navbar-list{
+   display: flex;
+   gap: 20px;
+}
+.left{
+    position: relative;
+}
+.input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #F7EFE9;
+    width: 450px;
+}
+.icon{
+    position: absolute;
+    top: 10px;
+    left: 420px;
+    color: #A19F9A;
+}
+.body{
+    background: #FFF6EE;
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    justify-content: space-around;
+    align-items: center;
+}
+.ele{
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.orange{
+    color: orange;
+}
+.disc{
+    color: #A19F9A;
+}
+.gap{
+    gap: 20px;
+}
+.shop{
+    padding: 20px;
+    background: orange;
+    color: #332F2B;
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+}
+.dollar{
+    display: inline;
+    font-size: 30px;
+    color: #332F2B;
+}
+.img1{
+    height: 120px;
+    width: 110px;
+    border-radius: 30px;
+}
+.img2{
+    height: 120px;
+    width: 110px;
+    border-radius: 30px;
+}
+.third{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.img3{
+    height: 120px;
+    width: 110px;
+    border-radius: 30px;
+}
+.img1:hover, .img2:hover, .img3:hover{
+   border: 2px solid orange;
+    cursor: pointer;
+}   
+.arrow{
+    padding: 20px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+}
+.arrow:hover{
+    background: orange;
+    color: white;
+}
+.mid{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.images{
+    border-top-left-radius: 60%;
+    border-top-right-radius: 60%;
+    border-bottom-left-radius: 60%;
+    border-bottom-right-radius: 60%;
+    height: 150px;
+}
+.sneaker{
+    text-align: center;
+}
+.t-shirt{
+    text-align: center;
+}
+.polo{
+    text-align: center;
+}
+.top{
+    text-align: center;
+}
+.shirt{
+    text-align: center;
+}
+.coll{
+    background: orange;
+    padding: 10px;
+    width: 150px;
+    border-radius: 20px;
+    text-align: center;
+    margin-left: 20px;
+}

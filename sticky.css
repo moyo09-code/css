@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    width: 100%;
+}
+.contain{
+    background: brown;
+    color: bisque;
+    width: 40%;
+    text-align: left;
+    
+}
+.container{
+    background: burlywood;
+    color: chocolate;
+    padding: 50px;
+    height: 20px;
+    width: 40%;
+    position: sticky;
+    top: 95px;
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        ul{
+            list-style: none;
+        }
+        .icon{
+            color: green;
+            display: inline;
+            background: rgb(228, 250, 228);
+            border-radius: 50%;
+            
+        }
+        .btn{
+            background: #61B986;
+            color: white;
+            border: 1px solid green;
+            width: 200%;
+            padding: 10px ;
+            border-radius: 10px;
+            margin-left: 70px;
+        }
+        .professional{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-bottom: 1px solid black;
+        }
+        .bold{
+            font-weight: 700;
+            font-size: 40px;
+            display: inline;
+        }
+        .flex{
+            /* margin-top: 50px; */
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        .right{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            border-right: 1px solid black;
+            height: 500px;
+            padding-right: 27%;
+        }
+        .chat{
+            padding: 10px;
+            border: 1px solid rgb(50, 172, 212);
+            background: lightcyan;
+            color: #000;
+            border-radius: 10px;
+            font-weight: 700;
+        }
+        .navbar-list{
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            font-size: 20px;
+        }
+        .number{
+            padding: 10px;
+            border: 1px solid rgb(239, 236, 236);
+            border-radius: 10px;
+            width: 50%;
+            background: white ;
+        }
+        .left{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+        /* .box{
+            background: blue;
+            color: black;
+            height: 200px;
+            font-weight: 700;
+            font-size: 75px;
+            align-items: center;
+        }
+        @media(max-width:1025px){
+            .box{
+                background: yellowgreen;
+                font-size: 50px;
+                color: goldenrod
+            }
+        }
+        @media(max-width:425px){
+            .box{
+                background: chartreuse;
+                color: cornflowerblue;
+                font-size: 25px;
+            }
+        } */
+    </style>
+</head>
+<body>
+    <!-- <div class="box">
+        this is a box for media queries
+    </div> -->
+    <div class="card">
+        <div class="professional">
+            <h4 class="prof">Professional</h4>
+            <p class="bold">12.99$</p>
+            <p>per month per user.</p>
+        </div>
+        <div class="flex">
+            <div class="right">
+                 <h2 class="header">Included.</h2>
+                 <ul class="navbar-list">
+                    <li> <p class="icon"><i class="bi bi-check-circle"></i></p>Up to 300 templates</li>
+                    <li> <p class="icon"> <i class="bi bi-check-circle"></i></p>Up to 5 users </li>
+                    <li> <p class="icon"> <i class="bi bi-check-circle"></i></p>Filters and labels</li>
+                    <li> <p class="icon"><i class="bi bi-check-circle"></i></p>Data export</li>
+                    <li> <p class="icon"> <i class="bi bi-check-circle"></i></p>Custom reports</li>
+                 </ul>
+                    <button class="btn">Get Started</button>
+            </div>
+            <div class="left">
+                <h2 class="header">Number of Users</h2>
+                <p class="txt">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestias, possimus.</p>
+                <button class="number">10</button>
+                <p>Need more than 500 user?</p>
+                <button class="chat">Chat with Us</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

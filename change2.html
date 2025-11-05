@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Tailwind Landing Page</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body id="landing" class="flex flex-col items-center justify-center min-h-screen bg-blue-100 transition-colors duration-500">
+  <div class="text-center">
+    <h1 id="mainText" class="text-4xl font-bold mb-6 text-gray-800 transition-all duration-500">
+      Welcome to My Landing Page
+    </h1>
+    <img 
+      id="mainImage" 
+      src="images.jpg/f3.jpg" 
+      alt="Landing Image"
+      class="rounded-2xl shadow-lg mb-6 transition-transform duration-500 hover:scale-105"
+    />
+    <br />
+    <button 
+      id="changeBtn"
+      class="px-6 py-3 bg-blue-500 text-white rounded-xl shadow-md hover:bg-yellow-700 transition-colors duration-300"
+    >
+      Change Page
+    </button>
+  </div>
+
+  <script>
+    const colors = [
+      'bg-red-200', 'bg-green-200', 'bg-yellow-200',
+      'bg-blue-200', 'bg-pink-200', 'bg-purple-200',
+      'bg-orange-200', 'bg-teal-200', 'bg-lime-200'
+    ];
+
+    const texts = [
+      'You discovered something new!',
+      'Page Refreshed ✨',
+      'Color Vibes Changed 🎨',
+      'New Mood Activated 😎',
+      'Welcome Back!',
+      'Fresh Look Unlocked 🔥'
+    ];
+
+    const images = [
+      'images.jpg/f3.jpg',
+      'images.jpg/mide2.jpg',
+      'images.jpg/cosmetic.jpg',
+      'images.jpg/F1.jpg',
+      'images.jpg/woman3.jpg'
+    ];
+
+    document.getElementById('changeBtn').addEventListener('click', () => {
+      const body = document.getElementById('landing');
+      const text = document.getElementById('mainText');
+      const img = document.getElementById('mainImage');
+
+  
+      const randomColor = colors[Math.floor(Math.random() * colors.length)];
+      const randomText = texts[Math.floor(Math.random() * texts.length)];
+      const randomImage = images[Math.floor(Math.random() * images.length)];
+
+     
+      body.className = `flex flex-col items-center justify-center min-h-screen ${randomColor} transition-colors duration-500`;
+      text.textContent = randomText;
+      img.src = randomImage;
+    });
+  </script>
+</body>
+</html>

@@ -9,8 +9,7 @@
     margin: 5px;
     grid-template-columns: 5fr 5fr;  
     height: 100vh; 
-    
-   
+
 } 
 .container1 .grid{
     background:white;

@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content:space-between;    
+    background: #FFFFFF;
+    padding: 50px;
+    font-weight: 700;
+}
+.logo{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.navbar-list{
+    display: flex;
+    gap: 55px;
+    font-size: 17px;
+    font-weight: 700;
+    font-family: "Mona Sans Extra-Light", sans-serif;
+   
+}
+.flex{
+    display: flex;
+    align-items: baseline;
+    gap: 100px;
+}
+.icons{
+    display: flex;
+    gap: 20px;
+}
+.pro{
+    color: white;
+    background: black;
+    padding: 7px ;
+    border-radius: 10px;
+    font-weight: 900;
+    font-family:"Mona Sans Extra-Bold", sans-serif;
+    font-size: 10px;
+    border: none;
+}
+.p{
+    display: inline;
+    font-family: "Mona Sans Extra-Light",  sans-serif;
+    color: #3D3D4E;
+}
+
+.bold{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Mona Sans Extra-Bold", sans-serif;
+    color: black;
+}
+.center{    
+    display: flex;
+    flex-direction: row;
+    background:#F1F2F9;
+    padding: 20px;
+    font-size: 20px;
+    align-items: center;
+}
+
+.mid{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 20px;
+    width: 100%;
+}
+.ion{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    justify-content: space-between;
+    padding-right: 10px;
+}
+.left{
+    position: relative;
+    margin: 10px;
+    margin-left: 50px;
+    padding: 40px;
+    font-weight:700;
+    font-family: "Mona Sans Extra-Light", sans-serif;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:flex-start;
+    gap: 20px;
+}
+.right{
+    height: 400px;
+    width: 500px;
+}
+.explore{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 200;
+}
+.grey{
+    color: white;
+    background: #3A3546;
+    width: 90px;
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+}
+.white{
+    background:rgb(255, 255, 255);
+    width: 100px;
+    padding: 11px;
+    border-radius: 20px;
+    border: none;
+}
+.inglass{
+    position: relative;
+    width: 100%;
+    height: 100px;
+}
+.indox{
+    width: 35%;
+    padding: 25px;
+    border-radius: 35px;
+    border: none;
+    background: whitesmoke;
+    font-size: 15px;
+    color: gray;
+}
+.glass{
+    position: absolute;
+    top: 3px;
+    left: 435px;
+    background:palevioletred;
+    color: white;
+    border: none;
+    padding: 20px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.pop{
+    display: inline;
+    font-size: 20px;
+    color: rgb(45, 45, 45);
+}
+.butt{
+    background: white;
+    border: 1px solid rgb(241, 238, 238);
+    padding: 10px;
+    color:gray;
+    border-radius: 15px;
+}
+.vid{
+    top: 250px;
+    right: 100px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+/* @font-face {
+    font-family: "Alkaline";
+    src: url("https://fontsforyou.com/fonts/a/Alkaline.ttf");
+}
+.your-style {
+    font-family: "Alkaline";
+} */

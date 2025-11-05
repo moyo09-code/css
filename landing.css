@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    position: absolute;
+}
+.container{
+    height: 100vh;
+    text-align: center;
+    width: 100%; 
+    /* background: rgb(122, 201, 235); */
+    padding: 90px;
+    position: relative;;
+}
+.header{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: 10px;
+    justify-content:space-around;
+   width: 100%;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    top: 10px;
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: large;
+    color: blueviolet;
+    gap: 100px;
+} 
+.search{
+    right: 5px;
+    top: 10px;
+}
+.link:hover{
+     cursor: pointer;
+    color: aqua;
+} 
+.lin:hover{
+     cursor: pointer;
+    color: aqua;
+} 
+.links:hover{
+     cursor: pointer;
+    color: aqua;
+} 
+.linkss:hover{
+    cursor: pointer;
+    color: aqua;
+}
+
+h1{
+    font-size: 70px;
+}
+h2{
+    color: rgb(129, 129, 129);
+    font-size: 55px;
+}
+.white{
+    background: white;
+    width:200px;
+    border-radius: 10px;
+    text-align: left;
+}
+.whit{
+    background: white;
+    width: 200px;
+    border-radius: 10px;
+    text-align: left;
+}
+.f{
+    color: thistle;
+    font-size: 10px;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.btn{
+    background: black;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+
+}
+.btn:hover{
+   background: rgb(122, 201, 235);
+    cursor: pointer;
+}
+.flex2{
+    display: flex;
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}

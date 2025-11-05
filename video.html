@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-red-800 text-white text-center">
+    <h2 class="text-5xl p-10 font-bold">My music</h2>
+    <audio class="ml-138" id="sound" src="FriendZone.mp3" controls autoplay></audio>
+    <button id="btn" style="background:grey; border: none; border-radius: 20px; margin-top: 20px; padding: 10px; "> click me😁</button>
+    <script>
+        see = document.getElementById('sound')
+        document.addEventListener("keydown", function(event){
+            console.log(event.key);
+            if(event.key === "." || event.key === "."){
+                see.play();
+            }
+            else if(event.key === "enter" || event.key === "Enter"){
+                see.pause();
+            }
+ });
+ console.log("Audio started playing");
+ see.addEventListener("play", function (){
+})
+    const lime = document.getElementById('btn');
+     document.getElementById('changeBtn').addEventListener('click', () => {
+            const body = document.getElementById('landing');
+
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+     })
+    </script>
+</body>
+</html>

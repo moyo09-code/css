@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.h1{
+    color: white;
+    background: purple;
+    height: 200px;
+    width: 200px;
+    transition: 1.5s;
+    animation: slideRight 5s infinite;
+}
+/* .h1:hover{
+    background: orange;
+    padding: 10px;
+    height: 250px;
+    width: 250px;
+    border-radius: 20px;
+} */
+/* 
+@keyframes changeBg{
+    0%{
+        background: purple;
+    }
+    15%{
+        background: blue;
+    }
+    45%{
+        background: green;
+    }
+    75%{
+        background: cyan;
+    }
+    100%{
+        background: orange;
+    }
+} */
+@keyframes slideRight{
+    0%{
+        background: purple;
+        transform: translateX(0);
+        padding: 15px;
+        border-radius: 0;
+    }
+    50%{
+        background: blue;
+        transform: translateX(300px);   
+        padding: 35px;
+        border-radius: 50%; 
+    }
+    100%{
+        background: orange;
+        transform: translateX(0);
+        padding: 15px;
+        border-radius: 0;
+    }
+  
+}

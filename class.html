@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID CLASS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 10px;
+        }
+        .box{
+            background: blue;
+            color: white;
+            padding: 30px;
+        }
+        .h{
+            color: chartreuse;
+            text-align: center;
+            font-size: 50px;
+        }
+        .col{
+            grid-column: span 2;
+            background: darkgrey;
+        }
+        .row{
+            grid-row: span 2;
+            background: salmon;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="h">
+            Grid class
+        </h1>
+        <div class="flex gap-2 items-center justify-between ">
+            <p class="bg-red-500 text-white p-5">a box</p>
+            <p class="bg-red-500 text-white p-5 flex-1">a box</p>
+            <p class="bg-red-500 text-white p-5 h-100">a box</p>
+            <p class="bg-red-500 text-white p-5">a box</p>
+            <p class="bg-red-500 text-white p-5">a box</p>
+            <p class="bg-red-500 text-white p-5">a box</p>
+        </div>
+        <div class="grid">
+            <div class="box">a box</div>
+            <div class="box">a box</div>
+            <div class="box">a box</div>
+            <div class="box col">a box</div>
+            <div class="box">a box</div>
+            <div class="box">a box</div>
+            <div class="box">a box</div>
+            <div class="box row">a box</div>
+            <div class="box">a box</div>            
+        </div>
+        <div class=". grid-rows-[50px_60px_70px]">
+
+        </div>
+    </div>
+</body>
+</html>
